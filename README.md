@@ -92,7 +92,7 @@
 
 <!-- Animated Contribution Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=2007PRIYAL&theme=react-dark&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph-psi.vercel.app/graph?username=2007PRIYAL&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&hide_border=true" width="100%" />
 </div>
 
 ---
@@ -113,14 +113,14 @@
 
 <div align="center">
   <a href="mailto:gpriyal123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-gpriyal123%40gmail.com-141321?style=for-the-badge&logo=gmail&logoColor=fe428e&labelColor=1f1d36" alt="Email Priyal" />
   </a>
   <!-- Uncomment and add your links below when ready:
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-141321?style=for-the-badge&logo=linkedin&logoColor=a9fef7&labelColor=1f1d36" alt="LinkedIn" />
   </a>
   <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-141321?style=for-the-badge&logo=vercel&logoColor=f8d847&labelColor=1f1d36" alt="Portfolio" />
   </a>
   -->
 </div>
